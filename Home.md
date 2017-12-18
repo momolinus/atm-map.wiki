@@ -1,4 +1,4 @@
-# Geldautomatenkarte (en: ATM-Map)
+# Geldautomatenkarte (eng: ATM-Map)
 
 Diese Karte benutzt die Daten des [OpenStreetMap-Projekts](https://www.openstreetmap.de). Die Karte stellt Geldautomaten mittels anklickbarer Icons hervorgehoben dar. Dabei gruppiert sie die Geldautomaten nach Verbünden, die ihren Kunden eine kostenlose Abhebung ermöglichen.
 
